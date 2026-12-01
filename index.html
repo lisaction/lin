@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lin Wang’s academic homepage: research in software security, AI for software engineering, LLM agents for fuzzing, and vulnerability management.">
+  <title>Lin</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231F2833'/%3E%3Ctext x='15' y='49' font-family='Georgia,serif' font-size='49' fill='%23F0B77D'%3EL%3C/text%3E%3C/svg%3E">
+  <script>
+    const savedTheme = localStorage.getItem('lin-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/site-data.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#about">Lin</a>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#service">Service</a></nav>
+      <button id="theme" type="button" hidden aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section id="about" aria-labelledby="name">
+      <aside aria-label="Portrait and contact information">
+        <img class="portrait" src="pic/Avatar.jpeg" width="1600" height="1600" alt="Portrait of Lin Wang">
+        <p id="contact"><!-- site:contact -->
+Email: wanglin AT sustech.edu.cn
+<!-- /site:contact --></p>
+      </aside>
+      <div class="bio">
+        <div id="intro"><!-- site:intro -->
+<h1 id="name">Lin Wang</h1>
+    <div id="bio"><p>I am a Postdoctoral Fellow at Southern University of Science and Technology (SUSTech), working with <a href="https://zhangyuqun.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yuqun Zhang</a>. My research interests lie in software security and software engineering. Recently, I have been interested in applying agents to address challenges in software analysis, as well as exploring how agents can conduct research autonomously.</p>
+<p>Previously, I was a Postdoctoral Fellow at Fudan University, working with <a href="https://yuanxzhang.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yuan Zhang</a> and <a href="https://min-yang-fudan.github.io/" target="_blank" rel="noopener noreferrer">Prof. Min Yang</a>. I received my Ph.D. from the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS), under the supervision of <a href="https://people.ucas.ac.cn/~tbb" target="_blank" rel="noopener noreferrer">Prof. Bibo Tu</a>.</p></div>
+<!-- /site:intro --></div>
+      </div>
+    </section>
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <div id="entries"><!-- site:entries -->
+<article class="entry">
+  <h3>Locating Security Patch Variants with Two-Dimensional Code Commit Features</h3>
+  <p class="authors"><strong>Lin Wang</strong>, Yuan Zhang, Xiaoting Chen, Min Yang</p>
+  <div class="entry-foot">
+    <span class="venue">IEEE Transactions on Information Forensics and Security (TIFS), 2025</span> <span class="tag" data-tag="CCF-A">CCF-A</span>
+  </div>
+</article>
+<article class="entry">
+  <h3>Applying Fuzz Driver Generation to Native C/C++ Libraries of OEM Android Framework: Obstacles and Solutions</h3>
+  <p class="authors">Shiyan Peng, Yuan Zhang, Jiarun Dai, Yue Gu, Zhuoxiang Shen, Jingcheng Liu, <strong>Lin Wang</strong>, Yong Chen, Yu Qin, Lei Ai, Xianfeng Lu, Min Yang</p>
+  <div class="entry-foot">
+    <span class="venue">Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering (ASE 2024, Industry Track)</span> <span class="tag" data-tag="CCF-A">CCF-A</span>
+  </div>
+</article>
+<article class="entry">
+  <h3>New PHP Language Features Make Your Static Code Analysis Tools Miss Vulnerabilities</h3>
+  <p class="authors"><strong>Lin Wang</strong>, Yuan Zhang, Xin Tan, Shengke Ye, Min Yang</p>
+  <div class="entry-foot">
+    <span class="venue">Proceedings of the 40th IEEE International Conference on Software Maintenance and Evolution (ICSME 2024)</span> <span class="tag" data-tag="CCF-B">CCF-B</span>
+  </div>
+</article>
+<article class="entry">
+  <h3>Log-based Anomaly Detection from Multi-view by Associating Anomaly Scores with User Trust</h3>
+  <p class="authors"><strong>Lin Wang</strong>, Kun Zhang, Chen Li, Bibo Tu</p>
+  <div class="entry-foot">
+    <span class="venue">Proceedings of the 20th IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom 2021)</span>
+  </div>
+</article>
+<article class="entry">
+  <h3>Evalt: Authenticate Implicitly Before Attacks</h3>
+  <p class="authors"><strong>Lin Wang</strong>, Chen Li, Bibo Tu</p>
+  <div class="entry-foot">
+    <span class="venue">Proceedings of the 28th International Conference on Telecommunications (ICT 2021)</span>
+  </div>
+</article>
+<article class="entry">
+  <h3>Simau: A Dynamic Privilege Management Mechanism for Host in Cloud Datacenters</h3>
+  <p class="authors"><strong>Lin Wang</strong>, Min Zhu, Qing Li, Bibo Tu</p>
+  <div class="entry-foot">
+    <span class="venue">Proceedings of the 20th International Conference on Information and Communications Security (ICICS 2018)</span>
+  </div>
+</article>
+<!-- /site:entries --></div>
+    </section>
+    <section id="service" aria-labelledby="service-title">
+      <h2 id="service-title">Service</h2>
+      <div id="service-list" class="service-groups"><!-- site:service-list -->
+<div class="service-group">
+  <h3>Journal Reviewer</h3>
+  <ul><li>IEEE Transactions on Information Forensics and Security (TIFS, 2026)</li><li>ACM Transactions on Software Engineering and Methodology (TOSEM, 2025)</li><li>Empirical Software Engineering (EMSE, 2024)</li></ul>
+</div>
+<div class="service-group">
+  <h3>Conference Reviewer</h3>
+  <ul><li>ACL Rolling Review (ARR, 2026; Emergency Reviewer for EMNLP 2026)</li></ul>
+</div>
+<div class="service-group">
+  <h3>Conference Sub-Reviewer</h3>
+  <ul><li>IEEE/ACM International Conference on Software Engineering (ICSE, 2026)</li><li>ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA, 2026)</li><li>USENIX Security Symposium (USENIX Security, 2024, 2023)</li></ul>
+</div>
+<!-- /site:service-list --></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>© 2026 Lin</p><p>Last updated <time datetime="2026-12">December 2026</time></p></div></footer>
+</body>
+</html>
